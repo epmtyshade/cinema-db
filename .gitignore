@@ -1,0 +1,11 @@
+# Служебные файлы Oracle Data Modeler
+*.local
+~*.xml
+
+# Временные файлы Office
+~$*
+
+# ОС
+Thumbs.db
+desktop.ini
+.DS_Store
