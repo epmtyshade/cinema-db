@@ -1,0 +1,131 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" id="6EE8D8A7-1459-1165-36EC-BC1EC39A06D0" directorySegmentName="seg_0" name="rental">
+   <createdBy>pleshkovns</createdBy>
+   <createdTime>2022-09-20 12:51:42 UTC</createdTime>
+   <changedBy>pleshkovns</changedBy>
+   <changedTime>2022-10-04 11:03:42 UTC</changedTime>
+   <ownerDesignName>schemakino</ownerDesignName>
+   <pkName>rental_PK</pkName>
+   <adequatelyNormalized>NO</adequatelyNormalized>
+   <expectedVolumes>0</expectedVolumes>
+   <fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+   <growthPercent>0</growthPercent>
+   <growthType>Year</growthType>
+   <maxVolumes>9999999</maxVolumes>
+   <minVolumes>0</minVolumes>
+   <normalForm>Third</normalForm>
+   <fonts>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Title</foType>
+         <fontStyle>1</fontStyle>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Attribute</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Datatype</foType>
+         <colorRGB>-16744448</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>PK Element</foType>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>FK Element</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>UK Element</foType>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Not Null</foType>
+         <colorRGB>-65536</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Key</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+   </fonts>
+   <attributes>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="cod_rental" id="309B26CC-A6AD-0DA9-4A83-B695D1CEEC17">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 12:54:01 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 12:54:23 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>4</dataTypePrecision>
+         <dataTypeScale>0</dataTypeScale>
+      </Attribute>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="cod_movie" id="77DF67C4-B5C5-48AA-4691-CE01A8C113F2">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 12:57:55 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 12:57:55 UTC</changedTime>
+         <generatorID>E29FA1C5-0850-4EB8-D988-AAB92FBF766E</generatorID>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <referedAttribute>FC3426ED-C3E2-E310-4083-2C8BB5672EC6</referedAttribute>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>3</dataTypePrecision>
+         <dataTypeScale>0</dataTypeScale>
+      </Attribute>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="rental_number" id="40479A01-FED5-57AE-FC0B-A062F16F0578">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 12:57:10 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 12:57:35 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>1</dataTypePrecision>
+         <dataTypeScale>0</dataTypeScale>
+      </Attribute>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="start_date" id="20322746-A9CF-396B-2F00-BFB4695A00B7">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 13:00:53 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 13:01:10 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT007</logicalDatatype>
+      </Attribute>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="end_date" id="9311B2E7-CA67-EC6F-A6E9-67223CE452D3">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 13:01:11 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 13:01:21 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT007</logicalDatatype>
+      </Attribute>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="rate_movie" id="96763C0C-E073-F3BA-F12C-DC23CD348FBD">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-10-04 11:03:29 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-10-04 11:03:42 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>5</dataTypePrecision>
+         <dataTypeScale>2</dataTypeScale>
+      </Attribute>
+   </attributes>
+   <identifiers>
+      <identifier class="oracle.dbtools.crest.model.design.logical.CandidateKey" id="19879732-7B49-75AF-EF28-DFC33DDAEADF" name="rental_PK">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 12:54:22 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 12:58:07 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <pk>true</pk>
+         <usedAttributes>
+            <attributeRef>309B26CC-A6AD-0DA9-4A83-B695D1CEEC17</attributeRef>
+         </usedAttributes>
+      </identifier>
+   </identifiers>
+</Entity>

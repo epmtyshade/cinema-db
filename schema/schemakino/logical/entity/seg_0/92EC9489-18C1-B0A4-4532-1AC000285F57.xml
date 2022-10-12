@@ -1,0 +1,99 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" id="92EC9489-18C1-B0A4-4532-1AC000285F57" directorySegmentName="seg_0" name="place_types">
+   <createdBy>pleshkovns</createdBy>
+   <createdTime>2022-09-20 12:36:44 UTC</createdTime>
+   <changedBy>pleshkovns</changedBy>
+   <changedTime>2022-09-20 12:38:39 UTC</changedTime>
+   <ownerDesignName>schemakino</ownerDesignName>
+   <pkName>place_types_PK</pkName>
+   <adequatelyNormalized>NO</adequatelyNormalized>
+   <expectedVolumes>0</expectedVolumes>
+   <fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+   <growthPercent>0</growthPercent>
+   <growthType>Year</growthType>
+   <maxVolumes>9999999</maxVolumes>
+   <minVolumes>0</minVolumes>
+   <normalForm>Third</normalForm>
+   <fonts>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Title</foType>
+         <fontStyle>1</fontStyle>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Attribute</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Datatype</foType>
+         <colorRGB>-16744448</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>PK Element</foType>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>FK Element</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>UK Element</foType>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Not Null</foType>
+         <colorRGB>-65536</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Key</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+   </fonts>
+   <attributes>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="cod_type" id="734EE47D-2867-698B-E799-53BC40289098">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 12:37:01 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 12:37:15 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>1</dataTypePrecision>
+         <dataTypeScale>0</dataTypeScale>
+      </Attribute>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="name_type" id="F33F6C82-7D6B-6DC5-9F64-219045ACF196">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 12:37:15 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 12:38:02 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT025</logicalDatatype>
+         <dataTypeSize>10</dataTypeSize>
+      </Attribute>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="rate_type" id="6E7023BC-822B-B1D9-B821-C89FA13AC250">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 12:38:02 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 12:38:23 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>5</dataTypePrecision>
+         <dataTypeScale>2</dataTypeScale>
+      </Attribute>
+   </attributes>
+   <identifiers>
+      <identifier class="oracle.dbtools.crest.model.design.logical.CandidateKey" id="D88C1AE8-F3E3-5A3F-EBCB-26115DED7CB3" name="place_types_PK">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 12:37:14 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 12:37:14 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <pk>true</pk>
+         <usedAttributes>
+            <attributeRef>734EE47D-2867-698B-E799-53BC40289098</attributeRef>
+         </usedAttributes>
+      </identifier>
+   </identifiers>
+</Entity>

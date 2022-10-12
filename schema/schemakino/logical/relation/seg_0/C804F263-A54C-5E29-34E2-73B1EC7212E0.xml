@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_7" id="C804F263-A54C-5E29-34E2-73B1EC7212E0" directorySegmentName="seg_0">
+   <createdBy>pleshkovns</createdBy>
+   <createdTime>2022-09-20 12:43:12 UTC</createdTime>
+   <changedBy>pleshkovns</changedBy>
+   <changedTime>2022-09-20 12:49:34 UTC</changedTime>
+   <ownerDesignName>schemakino</ownerDesignName>
+   <identifying>false</identifying>
+   <optionalSource>true</optionalSource>
+   <optionalTarget>false</optionalTarget>
+   <sourceCardinality>1</sourceCardinality>
+   <sourceEntity>C5FE54EE-C105-9B2A-F91D-70E375DCB932</sourceEntity>
+   <targetCardinalityString>*</targetCardinalityString>
+   <targetEntity>38395954-0A92-858D-3FAD-950E0DBBA3ED</targetEntity>
+   <transferable>true</transferable>
+</Relation>

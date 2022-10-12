@@ -1,0 +1,9 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<DataTypesDesign class="oracle.dbtools.crest.model.design.datatypes.DataTypesDesign" name="DataTypes" id="79AE3B76-8A37-F12F-4CA1-C37A58C5207E" mainViewID="52CC9735-5703-6007-D3B6-8FF05E48F214">
+   <createdBy>pleshkovns</createdBy>
+   <createdTime>2022-09-20 10:37:25 UTC</createdTime>
+   <changedBy>pleshkovns</changedBy>
+   <changedTime>2022-09-20 10:37:25 UTC</changedTime>
+   <ownerDesignName>schemakino</ownerDesignName>
+   <shouldBeOpen>false</shouldBeOpen>
+</DataTypesDesign>

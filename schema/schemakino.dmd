@@ -1,0 +1,10 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="schemakino" id="33D46BB0-7198-3FED-855C-18D4B5A72034" version="3.4">
+   <createdBy>pleshkovns</createdBy>
+   <createdTime>2022-09-20 10:37:24 UTC</createdTime>
+   <changedBy>pleshkovns</changedBy>
+   <changedTime>2022-09-20 13:14:38 UTC</changedTime>
+   <ownerDesignName>schemakino</ownerDesignName>
+   <capitalNames>false</capitalNames>
+   <designId>33D46BB0-7198-3FED-855C-18D4B5A72034</designId>
+</OSDM_Design>

@@ -1,0 +1,87 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" id="FDD4520D-7A67-5D36-D069-C99D1F0F8994" directorySegmentName="seg_0" name="companies">
+   <createdBy>pleshkovns</createdBy>
+   <createdTime>2022-10-04 11:07:46 UTC</createdTime>
+   <changedBy>pleshkovns</changedBy>
+   <changedTime>2022-10-04 11:07:46 UTC</changedTime>
+   <generatorID>C5FE54EE-C105-9B2A-F91D-70E375DCB932</generatorID>
+   <ownerDesignName>schemakino</ownerDesignName>
+   <pkName>companies_PK</pkName>
+   <fonts>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Title</foType>
+         <fontStyle>1</fontStyle>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Column</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Datatype</foType>
+         <colorRGB>-16744448</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>PK Element</foType>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>FK Element</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>UK Element</foType>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Not Null</foType>
+         <colorRGB>-65536</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Key</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+   </fonts>
+   <columns>
+      <Column class="oracle.dbtools.crest.model.design.relational.Column" name="cod_company" id="50C8A19F-0B2C-CF51-B5B2-20E5EBA8DBDD">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-10-04 11:07:46 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-10-04 11:07:46 UTC</changedTime>
+         <generatorID>C901714E-2CC5-9A82-8C67-4FA9D3CA7EAE</generatorID>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>3</dataTypePrecision>
+         <dataTypeScale>0</dataTypeScale>
+         <previousColumn>false</previousColumn>
+      </Column>
+      <Column class="oracle.dbtools.crest.model.design.relational.Column" name="company" id="C47703F5-C9EF-1B44-2D0C-88D958F292DF">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-10-04 11:07:46 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-10-04 11:07:46 UTC</changedTime>
+         <generatorID>4D2FA017-8EB0-AED7-5233-8AC391D05675</generatorID>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT025</logicalDatatype>
+         <dataTypeSize>30</dataTypeSize>
+         <previousColumn>false</previousColumn>
+      </Column>
+   </columns>
+   <indexes>
+      <ind_PK_UK class="oracle.dbtools.crest.model.design.relational.Index" id="3F4574CE-6B2C-3727-4ADF-3CF059D4786A" name="companies_PK">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-10-04 11:07:46 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-10-04 11:07:46 UTC</changedTime>
+         <generatorID>233F78D7-131D-A04F-5149-9B0C91E8C603</generatorID>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <pk>true</pk>
+         <indexState>Primary Constraint</indexState>
+         <indexColumnUsage>
+            <colUsage columnID="50C8A19F-0B2C-CF51-B5B2-20E5EBA8DBDD"/>
+         </indexColumnUsage>
+      </ind_PK_UK>
+   </indexes>
+</Table>

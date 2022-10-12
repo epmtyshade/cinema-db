@@ -1,0 +1,125 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" id="38395954-0A92-858D-3FAD-950E0DBBA3ED" directorySegmentName="seg_0" name="movies">
+   <createdBy>pleshkovns</createdBy>
+   <createdTime>2022-09-20 12:41:06 UTC</createdTime>
+   <changedBy>pleshkovns</changedBy>
+   <changedTime>2022-10-04 11:03:22 UTC</changedTime>
+   <ownerDesignName>schemakino</ownerDesignName>
+   <pkName>movies_PK</pkName>
+   <adequatelyNormalized>NO</adequatelyNormalized>
+   <expectedVolumes>0</expectedVolumes>
+   <fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+   <growthPercent>0</growthPercent>
+   <growthType>Year</growthType>
+   <maxVolumes>9999999</maxVolumes>
+   <minVolumes>0</minVolumes>
+   <normalForm>Third</normalForm>
+   <fonts>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Title</foType>
+         <fontStyle>1</fontStyle>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Attribute</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Datatype</foType>
+         <colorRGB>-16744448</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>PK Element</foType>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>FK Element</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>UK Element</foType>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Not Null</foType>
+         <colorRGB>-65536</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Key</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+   </fonts>
+   <attributes>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="cod_movie" id="FC3426ED-C3E2-E310-4083-2C8BB5672EC6">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 12:41:17 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 12:41:53 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>3</dataTypePrecision>
+         <dataTypeScale>0</dataTypeScale>
+      </Attribute>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="name_movie" id="BDFB0E62-10C8-0994-7516-D6DE148EF466">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 12:41:53 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 12:42:20 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT025</logicalDatatype>
+         <dataTypeSize>40</dataTypeSize>
+      </Attribute>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="cod_company" id="632A3272-92DE-75B7-B5D5-BF02E9101884">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 12:43:12 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 12:43:12 UTC</changedTime>
+         <generatorID>C804F263-A54C-5E29-34E2-73B1EC7212E0</generatorID>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <referedAttribute>C901714E-2CC5-9A82-8C67-4FA9D3CA7EAE</referedAttribute>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>3</dataTypePrecision>
+         <dataTypeScale>0</dataTypeScale>
+      </Attribute>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="cod_genre" id="6B3936B3-55BE-9F63-C7CD-DD45BCA6D3DC">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 12:43:08 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 12:43:08 UTC</changedTime>
+         <generatorID>348EBD8E-2FFB-3F95-1C75-83CFCDCED9C5</generatorID>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <referedAttribute>AB7C2809-D7E9-637C-B5CA-59C10934FCBA</referedAttribute>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>2</dataTypePrecision>
+         <dataTypeScale>0</dataTypeScale>
+      </Attribute>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="length" id="EE15A47B-2451-1775-1530-EA2C14CB2BED">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 12:42:20 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 12:42:37 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>3</dataTypePrecision>
+         <dataTypeScale>0</dataTypeScale>
+      </Attribute>
+   </attributes>
+   <identifiers>
+      <identifier class="oracle.dbtools.crest.model.design.logical.CandidateKey" id="03AED383-8836-29C3-02B3-2D2CF3AB81E4" name="movies_PK">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 12:41:52 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 12:49:34 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <pk>true</pk>
+         <usedAttributes>
+            <attributeRef>FC3426ED-C3E2-E310-4083-2C8BB5672EC6</attributeRef>
+         </usedAttributes>
+      </identifier>
+   </identifiers>
+</Entity>

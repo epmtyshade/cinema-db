@@ -1,0 +1,140 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" id="67A3F465-6DE6-661F-E210-9FD8EFC8F34E" directorySegmentName="seg_0" name="sales">
+   <createdBy>pleshkovns</createdBy>
+   <createdTime>2022-10-04 11:07:46 UTC</createdTime>
+   <changedBy>pleshkovns</changedBy>
+   <changedTime>2022-10-04 11:07:46 UTC</changedTime>
+   <generatorID>99FA4734-2694-602D-5420-69358D9B786E</generatorID>
+   <ownerDesignName>schemakino</ownerDesignName>
+   <fonts>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Title</foType>
+         <fontStyle>1</fontStyle>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Column</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Datatype</foType>
+         <colorRGB>-16744448</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>PK Element</foType>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>FK Element</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>UK Element</foType>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Not Null</foType>
+         <colorRGB>-65536</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Key</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+   </fonts>
+   <columns>
+      <Column class="oracle.dbtools.crest.model.design.relational.Column" name="cod_place" id="F8630A3A-FC38-7517-4281-3615A78A240C">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-10-04 11:07:46 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-10-04 11:07:46 UTC</changedTime>
+         <generatorID>723947E1-678D-2239-2689-CDA6A828A758</generatorID>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>3</dataTypePrecision>
+         <dataTypeScale>0</dataTypeScale>
+         <delegate>A99E1CA4-4BC6-F8B7-0AD2-42356B1EE0E6</delegate>
+         <previousColumn>false</previousColumn>
+         <associations>
+            <colAssociation fkAssociation="F65F6465-5CE8-F6BF-1EA3-AADBBD6ECA9E" referredColumn="A99E1CA4-4BC6-F8B7-0AD2-42356B1EE0E6"/>
+         </associations>
+      </Column>
+      <Column class="oracle.dbtools.crest.model.design.relational.Column" name="cod_seance" id="233B355E-6D2C-1CC0-29A5-EB53584548F9">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-10-04 11:07:46 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-10-04 11:07:46 UTC</changedTime>
+         <generatorID>423A71D8-663C-3447-30E3-5D2216C42333</generatorID>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>8</dataTypePrecision>
+         <dataTypeScale>0</dataTypeScale>
+         <delegate>D2BCB2DF-EBED-ADA6-BC8D-9585EC10B900</delegate>
+         <previousColumn>false</previousColumn>
+         <associations>
+            <colAssociation fkAssociation="79B70077-9789-0BDB-2079-55347B137169" referredColumn="D2BCB2DF-EBED-ADA6-BC8D-9585EC10B900"/>
+         </associations>
+      </Column>
+      <Column class="oracle.dbtools.crest.model.design.relational.Column" name="date_sale" id="65F77E41-6438-D934-213E-970B4284826E">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-10-04 11:07:46 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-10-04 11:07:46 UTC</changedTime>
+         <generatorID>62E43ADA-37F8-5E29-33C9-6824F7154A5C</generatorID>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT007</logicalDatatype>
+         <previousColumn>false</previousColumn>
+      </Column>
+      <Column class="oracle.dbtools.crest.model.design.relational.Column" name="final_price" id="125E9C11-155C-2FF4-E5FE-E916A382E850">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-10-04 11:07:46 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-10-04 11:07:46 UTC</changedTime>
+         <generatorID>F254D333-C17D-3E0E-A5C8-949B2D1D84CB</generatorID>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>4</dataTypePrecision>
+         <dataTypeScale>0</dataTypeScale>
+         <previousColumn>false</previousColumn>
+      </Column>
+      <Column class="oracle.dbtools.crest.model.design.relational.Column" name="place_status" id="23A9E310-0D53-01F1-2E71-1422ABF39CF5">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-10-04 11:07:46 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-10-04 11:07:46 UTC</changedTime>
+         <generatorID>C9DCCAA5-8E38-0C63-0112-685349A88283</generatorID>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT025</logicalDatatype>
+         <dataTypeSize>2</dataTypeSize>
+         <previousColumn>false</previousColumn>
+      </Column>
+   </columns>
+   <indexes>
+      <ind_PK_UK class="oracle.dbtools.crest.model.design.relational.Index" id="52D16471-7CC0-5725-7016-BC2B1BCABD2B" name="Relation_8">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-10-04 11:07:46 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-10-04 11:07:46 UTC</changedTime>
+         <generatorID>0030D57B-AFA0-31D1-4F65-2B157E4AC55B</generatorID>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <indexColumnUsage>
+            <colUsage columnID="F8630A3A-FC38-7517-4281-3615A78A240C"/>
+         </indexColumnUsage>
+      </ind_PK_UK>
+      <ind_PK_UK class="oracle.dbtools.crest.model.design.relational.Index" id="9E67D8F5-707E-8415-51EF-7294A9A84B71" name="Relation_9">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-10-04 11:07:46 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-10-04 11:07:46 UTC</changedTime>
+         <generatorID>C98B31A8-7F13-7081-B7AA-DC06CC7B468F</generatorID>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <indexColumnUsage>
+            <colUsage columnID="233B355E-6D2C-1CC0-29A5-EB53584548F9"/>
+         </indexColumnUsage>
+      </ind_PK_UK>
+   </indexes>
+</Table>

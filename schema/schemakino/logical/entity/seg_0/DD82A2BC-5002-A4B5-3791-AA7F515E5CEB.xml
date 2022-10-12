@@ -1,0 +1,113 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" id="DD82A2BC-5002-A4B5-3791-AA7F515E5CEB" directorySegmentName="seg_0" name="places">
+   <createdBy>pleshkovns</createdBy>
+   <createdTime>2022-09-20 10:45:32 UTC</createdTime>
+   <changedBy>pleshkovns</changedBy>
+   <changedTime>2022-10-04 11:06:30 UTC</changedTime>
+   <ownerDesignName>schemakino</ownerDesignName>
+   <pkName>cinema_PK</pkName>
+   <adequatelyNormalized>NO</adequatelyNormalized>
+   <expectedVolumes>0</expectedVolumes>
+   <fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+   <growthPercent>0</growthPercent>
+   <growthType>Year</growthType>
+   <maxVolumes>9999999</maxVolumes>
+   <minVolumes>0</minVolumes>
+   <normalForm>Third</normalForm>
+   <fonts>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Title</foType>
+         <fontStyle>1</fontStyle>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Attribute</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Datatype</foType>
+         <colorRGB>-16744448</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>PK Element</foType>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>FK Element</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>UK Element</foType>
+         <colorRGB>-16776961</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Not Null</foType>
+         <colorRGB>-65536</colorRGB>
+      </FontObject>
+      <FontObject class="oracle.dbtools.crest.model.design.FontObjectWr">
+         <foType>Key</foType>
+         <colorRGB>-16777216</colorRGB>
+      </FontObject>
+   </fonts>
+   <attributes>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="cod_place" id="4D101046-A070-02A2-4575-8D12920BED79">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 10:46:15 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 10:46:59 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>3</dataTypePrecision>
+         <dataTypeScale>0</dataTypeScale>
+      </Attribute>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="row" id="0B9F7E56-DF39-623C-F935-C223E8DD0210">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 11:17:24 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 11:17:43 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>2</dataTypePrecision>
+         <dataTypeScale>0</dataTypeScale>
+      </Attribute>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="number" id="1078D428-7A67-BF95-EFFB-DA346BCC6392">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 11:59:24 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 11:59:54 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>2</dataTypePrecision>
+         <dataTypeScale>0</dataTypeScale>
+      </Attribute>
+      <Attribute class="oracle.dbtools.crest.model.design.logical.Attribute" name="cod_type" id="20A998FF-377C-9C91-AD1D-9DDDFE72B0DF">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 12:38:39 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 12:38:39 UTC</changedTime>
+         <generatorID>4ED7D819-D7FF-04F6-52FB-27BBBA5603F4</generatorID>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <referedAttribute>734EE47D-2867-698B-E799-53BC40289098</referedAttribute>
+         <use>1</use>
+         <logicalDatatype>LOGDT019</logicalDatatype>
+         <dataTypePrecision>1</dataTypePrecision>
+         <dataTypeScale>0</dataTypeScale>
+      </Attribute>
+   </attributes>
+   <identifiers>
+      <identifier class="oracle.dbtools.crest.model.design.logical.CandidateKey" id="FA48905A-FD3B-F1B6-F264-CEF1524EAC2C" name="cinema_PK">
+         <createdBy>pleshkovns</createdBy>
+         <createdTime>2022-09-20 10:46:50 UTC</createdTime>
+         <changedBy>pleshkovns</changedBy>
+         <changedTime>2022-09-20 12:38:56 UTC</changedTime>
+         <ownerDesignName>schemakino</ownerDesignName>
+         <pk>true</pk>
+         <usedAttributes>
+            <attributeRef>4D101046-A070-02A2-4575-8D12920BED79</attributeRef>
+         </usedAttributes>
+      </identifier>
+   </identifiers>
+</Entity>

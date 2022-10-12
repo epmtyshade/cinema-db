@@ -1,0 +1,15 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" id="3CCE587B-C547-0DBF-B799-F5ED548823DB" directorySegmentName="seg_0" name="Relation_10">
+   <createdBy>pleshkovns</createdBy>
+   <createdTime>2022-10-04 11:07:46 UTC</createdTime>
+   <changedBy>pleshkovns</changedBy>
+   <changedTime>2022-10-04 11:07:46 UTC</changedTime>
+   <generatorID>E29FA1C5-0850-4EB8-D988-AAB92FBF766E</generatorID>
+   <ownerDesignName>schemakino</ownerDesignName>
+   <containerWithKeyObject>73033F2B-1DB4-9C80-8E98-F34051CA9622</containerWithKeyObject>
+   <deleteRule>RESTRICT</deleteRule>
+   <localFKIndex>B7EC784C-9186-671B-CE80-83E5FF7FBBB6</localFKIndex>
+   <keyObject>7ED21E22-488B-D02A-F5BF-0B36C772B2BA</keyObject>
+   <mandatory>true</mandatory>
+   <transferable>true</transferable>
+</FKIndexAssociation>
