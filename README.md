@@ -59,8 +59,6 @@
 docs/
 ├── Poyasnitelnaya_zapiska_k_kursovomu_proektu_SmirnovK_PO31.docx
 │                             пояснительная записка
-├── БАЗЫ ДАННЫХ_теоретические и языковые_основы.doc
-│                             теоретический материал по курсу
 └── images/                   модели для README
 
 schema/
