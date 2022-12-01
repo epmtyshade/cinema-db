@@ -57,8 +57,6 @@
 
 ```
 docs/
-├── Poyasnitelnaya_zapiska_k_kursovomu_proektu_SmirnovK_PO31.docx
-│                             пояснительная записка
 └── images/                   модели для README
 
 schema/
