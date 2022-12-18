@@ -1,0 +1,3 @@
+# GitHub по умолчанию считает SQL «данными» и не показывает его
+# в статистике языков. Помечаем как код, чтобы язык отображался.
+*.sql linguist-language=SQL linguist-detectable=true
